@@ -1,0 +1,10 @@
+
+# Lena - Quiz AI (separate from chatbot)
+GEMINI_API_KEY_QUIZ=AIzaSyDnNUruP-E23cpxIiUonVR1YpVsD2QSRF0
+GEMINI_MODEL_QUIZ=gemini-1.5-flash
+
+
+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
+
+Model: mistralai/mixtral-8x7b-instruct
+API key env var: OPENROUTER_API_KEY
